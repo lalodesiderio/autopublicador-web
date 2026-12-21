@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AutoPublicador — Desktop Creator Publishing &amp; Analytics Tool</title>
+  <style>
+    :root {
+      --bg: #0f172a; --card: #1e293b; --border: #334155;
+      --text: #f1f5f9; --muted: #94a3b8; --accent: #38bdf8; --green: #22c55e;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    nav {
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;
+      padding: 18px 32px; background: #162033; border-bottom: 1px solid var(--border);
+    }
+    nav .brand { font-weight: 800; font-size: 1.2rem; color: var(--text); text-decoration: none; }
+    nav .links { display: flex; gap: 22px; flex-wrap: wrap; }
+    nav .links a { color: var(--text); text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+    nav .links a:hover { color: var(--accent); }
+    main { max-width: 980px; margin: 0 auto; padding: 48px 24px 64px; }
+    .hero { text-align: center; padding: 24px 0 40px; }
+    .hero h1 { font-size: 2.3rem; margin: 0 0 14px; }
+    .hero p { color: var(--muted); font-size: 1.1rem; max-width: 720px; margin: 0 auto; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin-top: 32px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 22px; }
+    .card h3 { margin-top: 0; color: var(--accent); }
+    .card p { color: var(--muted); margin-bottom: 0; font-size: 0.95rem; }
+    .section { margin-top: 40px; background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 26px; }
+    .section h2 { margin-top: 0; }
+    ul { color: var(--muted); padding-left: 20px; }
+    li { margin: 8px 0; }
+    footer {
+      text-align: center; padding: 24px; border-top: 1px solid var(--border);
+      color: var(--muted); font-size: 0.9rem;
+    }
+    footer a { color: var(--accent); text-decoration: none; margin: 0 10px; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a class="brand" href="index.html">AutoPublicador</a>
+    <div class="links">
+      <a href="index.html">Home</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <h1>Desktop Video Publishing &amp; Analytics for Creators</h1>
+      <p>
+        AutoPublicador is a local desktop application built for content creators who manage
+        multiple channels across TikTok, YouTube, Instagram, and Facebook from their own computer.
+      </p>
+    </section>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Official API Integrations</h3>
+        <p>
+          Connects directly to TikTok (Login Kit, Display API, Content Posting API), YouTube Data API v3,
+          and Meta Graph API using standard OAuth 2.0 authorization.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Creator-Controlled Publishing</h3>
+        <p>
+          Preview your video locally, verify your connected creator account, configure privacy levels,
+          interaction settings (comments, duet, stitch), and commercial content disclosures before publishing.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Local-First Privacy</h3>
+        <p>
+          Videos, OAuth tokens, and channel analytics remain stored locally on the creator's own device
+          in an encrypted-permission SQLite database with zero third-party data resale.
+        </p>
+      </div>
+    </div>
+
+    <section class="section">
+      <h2>How AutoPublicador Works</h2>
+      <ul>
+        <li><strong>Connect Accounts:</strong> Creators authorize their own TikTok, YouTube, Facebook Page, and Instagram Professional accounts via official OAuth 2.0 flows.</li>
+        <li><strong>Organize Content Locally:</strong> Each video lives in its own local folder alongside its metadata (title, description, hashtags, and optional cover image).</li>
+        <li><strong>Review &amp; Publish:</strong> Creators can review video previews and explicitly configure privacy, interaction permissions, and commercial disclosures in the local dashboard, or run batch uploads for scheduled channels.</li>
+        <li><strong>Track Performance:</strong> View follower counts, views, likes, comments, and per-video performance across all connected profiles in one unified dashboard.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>Contact &amp; Support</h2>
+      <p style="color:var(--muted); margin:0;">
+        For support, data deletion questions, or compliance inquiries, please contact:
+        <strong>eduardoerasto5@gmail.com</strong>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 AutoPublicador</span>
+    <a href="terms.html">Terms of Service</a>
+    <a href="privacy.html">Privacy Policy</a>
+  </footer>
+</body>
+</html>

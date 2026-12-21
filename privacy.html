@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — AutoPublicador</title>
+  <style>
+    :root { --bg:#0f172a; --card:#1e293b; --border:#334155; --text:#f1f5f9; --muted:#cbd5e1; --accent:#38bdf8; }
+    body { margin:0; font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    nav { display:flex; justify-content:space-between; align-items:center; padding:18px 32px; background:#162033; border-bottom:1px solid var(--border); }
+    nav a { color:var(--text); text-decoration:none; font-weight:600; margin-left:20px; }
+    nav a:hover { color:var(--accent); }
+    main { max-width:860px; margin:36px auto; padding:32px; background:var(--card); border:1px solid var(--border); border-radius:12px; }
+    h1,h2 { color:var(--text); }
+    h2 { margin-top:28px; font-size:1.25rem; color:var(--accent); }
+    p,li { color:var(--muted); }
+    footer { text-align:center; padding:24px; color:#94a3b8; font-size:0.9rem; }
+    footer a { color:var(--accent); text-decoration:none; margin:0 10px; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html" style="margin-left:0;font-size:1.15rem;font-weight:800;">AutoPublicador</a>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+  </nav>
+
+  <main>
+    <h1>Privacy Policy</h1>
+    <p><strong>Effective Date:</strong> December 20, 2026</p>
+    <p>
+      AutoPublicador ("the Application") is a local desktop application designed to help content creators
+      publish their own videos and review channel analytics across TikTok, YouTube, Facebook Pages, and
+      Instagram Professional accounts.
+    </p>
+
+    <h2>1. Information We Access</h2>
+    <p>When you explicitly authorize an account via OAuth 2.0, the Application accesses only the data permitted by the scopes you approve:</p>
+    <ul>
+      <li><strong>TikTok:</strong> Basic profile display name and avatar, creator posting capabilities, video list, account statistics, and video upload/publishing permissions (Login Kit, Display API, and Content Posting API).</li>
+      <li><strong>YouTube:</strong> Channel metadata, video upload permissions, and channel/video statistics via YouTube Data API v3.</li>
+      <li><strong>Meta (Facebook &amp; Instagram):</strong> Managed Facebook Pages, linked Instagram Professional accounts, media publishing permissions, and engagement metrics via Meta Graph API.</li>
+    </ul>
+
+    <h2>2. Local Storage &amp; No Third-Party Sharing</h2>
+    <p>
+      AutoPublicador runs locally on the user's own computer. OAuth access tokens, refresh tokens,
+      publication logs, and analytics snapshots are stored exclusively in a local SQLite database on the
+      user's machine with restricted file permissions. We do <strong>not</strong> sell, rent, transfer, or
+      share your personal data, tokens, or videos with any third party.
+    </p>
+
+    <h2>3. How Data Is Used</h2>
+    <ul>
+      <li>To authenticate your connected creator accounts and refresh expired OAuth tokens automatically.</li>
+      <li>To upload and publish videos that you explicitly select or place in your local publishing folders.</li>
+      <li>To display your own account and video performance metrics inside your local dashboard.</li>
+    </ul>
+
+    <h2>4. Data Retention &amp; Revocation</h2>
+    <p>
+      You may disconnect any account at any time from the local dashboard ("Accounts OAuth" tab), which
+      immediately deletes its stored tokens from the local database. You may also revoke the Application's
+      access directly in your TikTok, Google, or Meta account security settings.
+    </p>
+
+    <h2>5. Third-Party Platform Policies</h2>
+    <p>
+      Your use of connected platforms is also governed by their respective privacy policies, including
+      TikTok's Privacy Policy, Google's Privacy Policy, and Meta's Privacy Policy.
+    </p>
+
+    <h2>6. Contact</h2>
+    <p>
+      For privacy inquiries or support requests, contact: <strong>eduardoerasto5@gmail.com</strong>.
+    </p>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 AutoPublicador</span>
+    <a href="terms.html">Terms of Service</a>
+    <a href="privacy.html">Privacy Policy</a>
+  </footer>
+</body>
+</html>
