@@ -4,6 +4,9 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>AutoPublicador — Desktop Creator Publishing &amp; Analytics Tool</title>
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="shortcut icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="apple-touch-icon" href="icon.png" />
   <style>
     :root {
       --bg: #0f172a; --card: #1e293b; --border: #334155;
@@ -13,14 +16,19 @@
     body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
     nav {
       display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;
-      padding: 18px 32px; background: #162033; border-bottom: 1px solid var(--border);
+      padding: 16px 32px; background: #162033; border-bottom: 1px solid var(--border);
     }
-    nav .brand { font-weight: 800; font-size: 1.2rem; color: var(--text); text-decoration: none; }
+    nav .brand {
+      display: inline-flex; align-items: center; gap: 12px;
+      font-weight: 800; font-size: 1.2rem; color: var(--text); text-decoration: none;
+    }
+    nav .brand img { width: 38px; height: 38px; border-radius: 9px; display: block; }
     nav .links { display: flex; gap: 22px; flex-wrap: wrap; }
     nav .links a { color: var(--text); text-decoration: none; font-weight: 600; font-size: 0.95rem; }
     nav .links a:hover { color: var(--accent); }
-    main { max-width: 980px; margin: 0 auto; padding: 48px 24px 64px; }
-    .hero { text-align: center; padding: 24px 0 40px; }
+    main { max-width: 980px; margin: 0 auto; padding: 44px 24px 64px; }
+    .hero { text-align: center; padding: 16px 0 36px; }
+    .hero-icon { width: 96px; height: 96px; border-radius: 22px; margin: 0 auto 18px; display: block; box-shadow: 0 8px 24px rgba(0,0,0,.45); }
     .hero h1 { font-size: 2.3rem; margin: 0 0 14px; }
     .hero p { color: var(--muted); font-size: 1.1rem; max-width: 720px; margin: 0 auto; }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin-top: 32px; }
@@ -40,7 +48,10 @@
 </head>
 <body>
   <nav>
-    <a class="brand" href="index.html">AutoPublicador</a>
+    <a class="brand" href="index.html">
+      <img src="icon.png" alt="AutoPublicadorLocal App Icon" />
+      <span>AutoPublicadorLocal</span>
+    </a>
     <div class="links">
       <a href="index.html">Home</a>
       <a href="terms.html">Terms of Service</a>
@@ -50,9 +61,10 @@
 
   <main>
     <section class="hero">
-      <h1>Desktop Video Publishing &amp; Analytics for Creators</h1>
+      <img class="hero-icon" src="icon.png" alt="AutoPublicadorLocal App Icon" />
+      <h1>AutoPublicadorLocal — Desktop Video Publishing &amp; Analytics</h1>
       <p>
-        AutoPublicador is a local desktop application built for content creators who manage
+        AutoPublicadorLocal is a local desktop application built for content creators who manage
         multiple channels across TikTok, YouTube, Instagram, and Facebook from their own computer.
       </p>
     </section>
@@ -76,13 +88,13 @@
         <h3>Local-First Privacy</h3>
         <p>
           Videos, OAuth tokens, and channel analytics remain stored locally on the creator's own device
-          in an encrypted-permission SQLite database with zero third-party data resale.
+          in a restricted-permission SQLite database with zero third-party data resale.
         </p>
       </div>
     </div>
 
     <section class="section">
-      <h2>How AutoPublicador Works</h2>
+      <h2>How AutoPublicadorLocal Works</h2>
       <ul>
         <li><strong>Connect Accounts:</strong> Creators authorize their own TikTok, YouTube, Facebook Page, and Instagram Professional accounts via official OAuth 2.0 flows.</li>
         <li><strong>Organize Content Locally:</strong> Each video lives in its own local folder alongside its metadata (title, description, hashtags, and optional cover image).</li>
@@ -101,7 +113,7 @@
   </main>
 
   <footer>
-    <span>&copy; 2026 AutoPublicador</span>
+    <span>&copy; 2026 AutoPublicadorLocal</span>
     <a href="terms.html">Terms of Service</a>
     <a href="privacy.html">Privacy Policy</a>
   </footer>
